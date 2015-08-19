@@ -1,6 +1,6 @@
-Pages
+Help Pages
 * [Content Transitions](https://github.com/concerto/concerto-frontend/wiki/Transitions)
-
+* [Frontend Server API](https://github.com/concerto/concerto-frontend/wiki/Frontend-Server-API)
 
 Concerto Frontend
 =================
