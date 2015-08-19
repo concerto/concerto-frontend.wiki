@@ -1,4 +1,3 @@
-# Transitions
 The Concerto Frontend supports various transitions through the use of [field configs](https://github.com/concerto/concerto/wiki/Field-Configuration). 
 
 By default, content will use a fade in transition upon entry and a fade out transition upon exit. 
